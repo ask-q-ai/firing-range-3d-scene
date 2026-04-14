@@ -1,0 +1,17 @@
+{
+  "version": "1",
+  "kind": "visman",
+  "id": "firing-range-3d-scene",
+  "name": "Firing Range 3d Scene",
+  "description": "Standalone Firing Range 3d scene package for the VisMan marketplace migration batch.",
+  "entry": "scene.yaml",
+  "tags": [
+    "3d",
+    "firing",
+    "range",
+    "scene"
+  ],
+  "sources": [
+    "scene.yaml"
+  ]
+}
